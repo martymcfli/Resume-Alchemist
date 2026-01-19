@@ -1,0 +1,5 @@
+{
+  "name": "A Resume Alchemist",
+  "description": "A smart resume formatter that uses Gemini to extract structured data from raw text and formats it into a standardized template layout.",
+  "requestFramePermissions": []
+}
